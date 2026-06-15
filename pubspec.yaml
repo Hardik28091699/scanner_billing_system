@@ -1,5 +1,5 @@
 name: scanner_billing
-description: "A new Flutter project."
+description: "ScanBill: A retail scanner billing system built with Flutter. Supports local SQLite storage, camera and BLE barcode scanning, store-wise inventory management, PDF receipt generation, and Firestore cloud synchronization."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
