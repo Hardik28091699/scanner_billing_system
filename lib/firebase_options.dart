@@ -50,7 +50,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDDoIGtuHw5ev8_AmRtFRm4JUYKdMHwQ0k',
+    apiKey: const String.fromEnvironment('FIREBASE_ANDROID_API_KEY'),
     appId: '1:252282175063:android:69996cbf526fe2056f6d12',
     messagingSenderId: '252282175063',
     projectId: 'billing-system-sb-2026',
@@ -58,7 +58,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCKu2hu7ydyyk4V7OXpfLsRbheVydTPBwY',
+    apiKey: const String.fromEnvironment('FIREBASE_IOS_API_KEY'),
     appId: '1:252282175063:ios:ed1a0b83d1babf286f6d12',
     messagingSenderId: '252282175063',
     projectId: 'billing-system-sb-2026',
