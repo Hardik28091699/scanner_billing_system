@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252282175063",
+    "project_id": "billing-system-sb-2026",
+    "storage_bucket": "billing-system-sb-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252282175063:android:69996cbf526fe2056f6d12",
+        "android_client_info": {
+          "package_name": "com.scanbill.scanner_billing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDoIGtuHw5ev8_AmRtFRm4JUYKdMHwQ0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
