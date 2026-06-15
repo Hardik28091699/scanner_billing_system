@@ -1,16 +1,10 @@
-# scanner_billing
+# ScanBill (Scanner Billing System)
 
-A new Flutter project.
+ScanBill is a retail scanner billing system built with Flutter. 
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+- **Local SQLite Storage**: Fast, offline-first local database.
+- **Camera & BLE/HID Barcode Scanning**: Scan items easily with either device camera or physical external hardware scanner.
+- **Store-wise Inventory Management**: Manage stock levels, add new products, and edit product details with store isolation.
+- **PDF Receipt Generation**: Generate and share professional receipts instantly.
+- **Firestore Cloud Synchronization**: Automatically sync local records with Firebase Firestore when online.
